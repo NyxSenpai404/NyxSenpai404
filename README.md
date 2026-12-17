@@ -8,7 +8,19 @@ En mis proyectos combino **Photoshop** para componer escenas, **After Effects** 
 
 ### Herramientas que uso
 
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,py,git,vscode,unity,ps,ai,ae,pr&amp;theme=dark" alt="HTML, CSS, JavaScript, Node.js, Python, Git, Visual Studio Code, Unity, Photoshop, Illustrator, After Effects y Premiere Pro" width="660">
+<img src="./tecnologias.svg" width="664" alt="HTML, CSS, JavaScript, Material UI, Node.js, PHP, Python, Java, C, C++, C# y Rust. MySQL, PostgreSQL, SQLite, SQL Server, Oracle, Firebase, XAMPP, Docker, Postman, Linux, Bash y Cisco Networking Academy (NetAcad). Visual Studio Code, Visual Studio, .NET, Eclipse, Apache NetBeans, Git, GitHub, Git Bash, Android Studio, Dart, Flutter y Arduino (C/C++). Claude, Codex, Antigravity, Unity, Godot, Blender, Cinema 4D, Figma, Illustrator, Photoshop, After Effects y Premiere Pro.">
+
+<details>
+<summary>Ver tecnologías por área</summary>
+
+- **Programación y web** · HTML, CSS, JavaScript, Material UI, Node.js, PHP, Python, Java, C, C++, C# y Rust.
+- **Datos, infraestructura y redes** · MySQL, PostgreSQL, SQLite, SQL Server, Oracle, Firebase, XAMPP, Docker, Postman, Linux, Bash y Cisco Networking Academy (NetAcad).
+- **Entornos, móvil y electrónica** · Visual Studio Code, Visual Studio, .NET, Eclipse, Apache NetBeans, Git, GitHub, Git Bash, Android Studio, Dart, Flutter y Arduino (C/C++).
+- **IA, videojuegos y diseño** · Claude, Codex, Antigravity, Unity, Godot, Blender, Cinema 4D, Figma, Illustrator, Photoshop, After Effects y Premiere Pro.
+
+[Créditos de los iconos](./CREDITOS.md)
+
+</details>
 
 ## Proyecto destacado · [HumanCraft](https://github.com/NyxSenpai404/HumanCraft)
 
